@@ -3,7 +3,8 @@ import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 import { getAnalytics } from 'firebase/analytics';
 
-// TODO: Replace the following with your app's Firebase project configuration
+//  Firebase project configuration
+
 const firebaseConfig = {
   apiKey: "AIzaSyCzF8tiRZOT804gPfNdHUFEbrqigqjS-hU",
   authDomain: "august-copilot-453118-r1.firebaseapp.com",
@@ -20,3 +21,6 @@ const auth = getAuth(app);
 const analytics = getAnalytics(app);
 
 export { auth, analytics }; 
+
+
+

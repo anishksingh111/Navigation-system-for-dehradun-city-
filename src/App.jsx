@@ -22,7 +22,7 @@ const App = () => {
   const handleLogout = () => signOut(auth);
 
   return (
-    <div className="relative h-screen w-screen overflow-hidden bg-gray-50">
+    <div className="relative h-screen w-screen overflow-hidden bg-white dark:bg-gray-900">
       <Navbar
         user={user}
         onLogout={handleLogout}

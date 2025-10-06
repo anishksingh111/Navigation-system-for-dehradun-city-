@@ -50,7 +50,7 @@ const DirectionsPanel = ({
   const speedFactors = {
     walking: 5,
     cycling: 15,
-    driving: 40,
+    driving: 50,
   };
 
   useEffect(() => {

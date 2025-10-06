@@ -84,7 +84,7 @@ const MapApp = ({ routeInfo, setRouteInfo }) => {
   }, []);
 
   return (
-    <div className="relative h-full w-full bg-gray-100 dark:bg-gray-900 transition-colors">
+    <div className="relative h-full w-full bg-white dark:bg-gray-900 transition-colors">
       <MapCanvas 
         setFeatures={setFeatures} 
         onClearMap={handleClearMap}
